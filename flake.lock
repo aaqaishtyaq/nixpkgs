@@ -10,11 +10,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1794848869,
-        "narHash": "sha256-pXQ4O2DwanM/55Q7AYdFAWSa+BkEIgmE9QwaZQTAWSk=",
+        "lastModified": 1796312861,
+        "narHash": "sha256-pXF7kymMtm+QzV6QdFOH9PwF9xoyOJGMNOr33CycjMM=",
         "owner": "nix-community",
         "repo": "comma",
-        "rev": "9e31068e1f8fe092d08beba79d0112f4ff9e5a9a",
+        "rev": "9b3a71ab510bf7ef4add3e0579f57331e0869ef0",
         "type": "github"
       },
       "original": {
@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796097184,
-        "narHash": "sha256-ODt8fCTzG7Ijfja5S9j9Ea9Gle0XJrbeVRwuCG58ut8=",
+        "lastModified": 1796352728,
+        "narHash": "sha256-WCJhx2FSyKfD6WUafVV0uQdMSzxHh6deihCY1P5zvRg=",
         "owner": "lnl7",
         "repo": "nix-darwin",
-        "rev": "1722c669c27ac41528d73e4933f4bbede026f34b",
+        "rev": "577bc862f3874459327c8b4cdf40c276c7e3f496",
         "type": "github"
       },
       "original": {
@@ -169,11 +169,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796271879,
-        "narHash": "sha256-6Z1TGu7XPMSZEXnRZM9VyoWw6y3qiJp6RNUXbZVXj48=",
+        "lastModified": 1796309565,
+        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2804134ce5809d705ea299e4f98ad4552b065788",
+        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
         "type": "github"
       },
       "original": {
@@ -215,11 +215,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792096940,
-        "narHash": "sha256-75jRkpI2iya4fd/FPOyE9+BuiAp/2sV/hYtwrj6IyME=",
+        "lastModified": 1795515138,
+        "narHash": "sha256-h24Pj3Beqf5DhxwLZ0Bvs60rPfcfH8gY2py2++m/uUs=",
         "owner": "nix-community",
         "repo": "naersk",
-        "rev": "5c7912af5141e323ff0bd25c95bd6d3b889b8c53",
+        "rev": "16019d3366f609c2fe854f37c7adc62b35090ff2",
         "type": "github"
       },
       "original": {
@@ -253,11 +253,11 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1796279196,
-        "narHash": "sha256-lr+RxmAzRHICNqQVKiwlyTPCEacKzzEst9quBRJaQOI=",
+        "lastModified": 1796394997,
+        "narHash": "sha256-lSppMQHSwDBeBREk2sYQsqFxmKBUNHKLE3SLkaLUfvw=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "00d420509e7033b8afcee58252dae0f86102c5d4",
+        "rev": "12cb6b4ade5b9ee6f64ff1b5ae39e6006d624111",
         "type": "github"
       },
       "original": {
@@ -269,11 +269,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1796171705,
-        "narHash": "sha256-I9pn9wdXH4dhwQGMhbLLtUeVp1t4Rh1Y9s1PMA6SPaY=",
+        "lastModified": 1796327253,
+        "narHash": "sha256-1DHFSf2dQ2ABvHKJupCZqobT5W9bkb7DhniJHME5o6Q=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "38ecf12a383071a988ae94e929e06447d74a34e4",
+        "rev": "fc11a332bbf07e63dae2b3c12b70c03dd2bf3cec",
         "type": "github"
       },
       "original": {
